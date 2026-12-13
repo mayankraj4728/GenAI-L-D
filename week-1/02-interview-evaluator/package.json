@@ -1,0 +1,21 @@
+{
+  "name": "02-interview-evaluator",
+  "version": "1.0.0",
+  "description": "AI Interview Feedback System using LangChain ChatGoogle and Express",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.17",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "langchain": "^1.6.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
